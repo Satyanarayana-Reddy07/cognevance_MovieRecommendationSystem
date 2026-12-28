@@ -1,0 +1,25 @@
+Users: 610, Movies: 9724, Ratings: 100836, Movies used by model: 1297
+
+Top 5 recommendations for user 1:
+  1. Ferris Bueller's Day Off (1986)  [Comedy]
+  2. Die Hard (1988)  [Action|Crime|Thriller]
+  3. Breakfast Club, The (1985)  [Comedy|Drama]
+  4. Fifth Element, The (1997)  [Action|Adventure|Comedy|Sci-Fi]
+  5. Sixth Sense, The (1999)  [Drama|Horror|Mystery]
+
+Top 5 recommendations for user 10:
+  1. Pirates of the Caribbean: The Curse of the Black Pearl (2003)  [Action|Adventure|Comedy|Fantasy]
+  2. Ocean's Eleven (2001)  [Crime|Thriller]
+  3. Catch Me If You Can (2002)  [Crime|Drama]
+  4. Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone) (2001)  [Adventure|Children|Fantasy]
+  5. Harry Potter and the Chamber of Secrets (2002)  [Adventure|Fantasy]
+
+Top 5 recommendations for user 50:
+  1. Star Wars: Episode V - The Empire Strikes Back (1980)  [Action|Adventure|Sci-Fi]
+  2. Groundhog Day (1993)  [Comedy|Fantasy|Romance]
+  3. Reservoir Dogs (1992)  [Crime|Mystery|Thriller]
+  4. Star Wars: Episode IV - A New Hope (1977)  [Action|Adventure|Sci-Fi]
+  5. Back to the Future (1985)  [Adventure|Comedy|Sci-Fi]
+
+Precision@10 (model): 0.168
+Precision@10 (popularity baseline): 0.114
