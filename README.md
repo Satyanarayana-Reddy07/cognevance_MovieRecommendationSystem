@@ -22,3 +22,7 @@ python main.py
 ## Dataset
 MovieLens ml-latest-small by GroupLens (https://grouplens.org/datasets/movielens/).
 F. M. Harper and J. A. Konstan, "The MovieLens Datasets: History and Context", ACM TiiS, 2015.
+
+## screenshots
+<img width="1920" height="1081" alt="screenshot" src="https://github.com/user-attachments/assets/4d7f20f8-b09b-443c-b78e-72da0d18ac98" />
+
