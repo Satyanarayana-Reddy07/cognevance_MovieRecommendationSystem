@@ -76,6 +76,8 @@ def main():
     movies, ratings = load_data()
     make_charts(movies, ratings)
     matrix, sim = build_model(ratings)
+    (ROOT / "models").mkdir(exist_ok=True)
+    sim.astype("float32").to_pickle(ROOT / "models" / "similarity_model.pkl")
     info = movies.set_index("movieId")
     lines = [f"Users: {ratings.userId.nunique()}, Movies: {ratings.movieId.nunique()}, "
              f"Ratings: {len(ratings)}, Movies used by model: {matrix.shape[1]}"]
